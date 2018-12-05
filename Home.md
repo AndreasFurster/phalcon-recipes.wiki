@@ -28,3 +28,10 @@ Mensen die recepten willen lezen hoeven niet in te loggen. Mensen die een recept
 ## Indeling
 ![Indeling](https://github.com/AndreasFurster/phalcon-recipes/blob/master/wiki/indeling.png)
 
+## Lettertypes en kleuren
+**Lettertype heading:**
+**Lettertype content:**
+
+**Primare kleur:**
+**Secundaire kleur:**
+
