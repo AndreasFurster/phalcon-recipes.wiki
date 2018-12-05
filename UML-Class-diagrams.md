@@ -1,1 +1,1 @@
-![UML Class diagram](https://github.com/AndreasFurster/phalcon-recipes/blob/master/wiki/diagrams/Class%20Diagram.png)
+![Class diagram](https://github.com/AndreasFurster/phalcon-recipes/blob/master/wiki/diagrams/Class%20Diagram1.png)
