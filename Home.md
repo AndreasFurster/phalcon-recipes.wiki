@@ -25,5 +25,6 @@ Mensen die recepten willen lezen hoeven niet in te loggen. Mensen die een recept
 
 * **Inloggen** _of_ **Uitloggen**
 
-
+## Indeling
+![Indeling](https://github.com/AndreasFurster/phalcon-recipes/blob/master/wiki/indeling.png)
 
