@@ -32,6 +32,6 @@ Mensen die recepten willen lezen hoeven niet in te loggen. Mensen die een recept
 **Lettertype heading:** BioRhyme  
 **Lettertype content:** Cabin
 
-**Primare kleur:** `#1C1B1A`
-**Secundaire kleur:** `#894444`
+**Primare kleur:** `#1C1B1A`  
+**Secundaire kleur:** `#894444`  
 
