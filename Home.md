@@ -29,9 +29,9 @@ Mensen die recepten willen lezen hoeven niet in te loggen. Mensen die een recept
 ![Indeling](https://github.com/AndreasFurster/phalcon-recipes/blob/master/wiki/indeling.png)
 
 ## Lettertypes en kleuren
-**Lettertype heading:**
-**Lettertype content:**
+**Lettertype heading:** BioRhyme  
+**Lettertype content:** Cabin
 
-**Primare kleur:**
-**Secundaire kleur:**
+**Primare kleur:** `#1C1B1A`
+**Secundaire kleur:** `#894444`
 
