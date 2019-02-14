@@ -1,0 +1,1 @@
+![ERD](diagrams/entity-relationship-diagram.png)

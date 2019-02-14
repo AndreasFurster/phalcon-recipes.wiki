@@ -1,1 +1,0 @@
-![ERD](https://github.com/AndreasFurster/phalcon-recipes/blob/master/wiki/diagrams/Entity%20Relationship%20Diagram.png)

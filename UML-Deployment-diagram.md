@@ -1,1 +1,0 @@
-![Deployment](https://github.com/AndreasFurster/phalcon-recipes/blob/master/wiki/diagrams/Deployment%20Diagram.png)

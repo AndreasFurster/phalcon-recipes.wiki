@@ -26,7 +26,7 @@ Mensen die recepten willen lezen hoeven niet in te loggen. Mensen die een recept
 * **Inloggen** _of_ **Uitloggen**
 
 ## Indeling
-![Indeling](images/indeling.png)
+![Indeling](diagrams/indeling.png)
 
 ## Lettertypes en kleuren
 **Lettertype heading:** BioRhyme  

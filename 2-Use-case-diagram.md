@@ -1,0 +1,1 @@
+![Use case diagram](diagrams/use-case-diagram.png)
