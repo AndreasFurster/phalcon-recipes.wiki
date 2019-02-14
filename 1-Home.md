@@ -1,3 +1,4 @@
+## Introduction
 Welcome to the phalcon-recipes wiki!
 More info about this project is written in Dutch below.
 
